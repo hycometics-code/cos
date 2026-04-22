@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUX & PURE | 차세대 뷰티 솔루션</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; scroll-behavior: smooth; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .glass-morphism { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        .product-card:hover .quick-view { opacity: 1; transform: translateY(0); }
+        .ai-scanner { background: linear-gradient(180deg, transparent 0%, #d4af37 50%, transparent 100%); height: 2px; width: 100%; position: absolute; animation: scan 2s infinite; }
+        @keyframes scan { 0% { top: 0%; } 100% { top: 100%; } }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #d4af37; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-[#fafaf9] text-[#1a1a1a]">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-morphism border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="text-2xl font-serif font-bold tracking-tighter text-[#d4af37]">LUX & PURE</div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="#shop" class="hover:text-[#d4af37] transition">SHOP</a>
+                <a href="#ai-diagnostic" class="hover:text-[#d4af37] transition">AI 진단</a>
+                <a href="#review" class="hover:text-[#d4af37] transition">REVIEW</a>
+                <a href="#about" class="hover:text-[#d4af37] transition">ABOUT</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button class="p-2 hover:bg-gray-100 rounded-full"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="p-2 hover:bg-gray-100 rounded-full relative">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="absolute top-1 right-1 bg-[#d4af37] text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">2</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-[#d4af37] font-bold tracking-widest text-sm mb-4 block">SLOW-AGING CAMPAIGN</span>
+                <h1 class="text-5xl md:text-7xl font-serif leading-tight mb-6">당신의 피부를 위한<br>과학적 큐레이션</h1>
+                <p class="text-gray-500 text-lg mb-8 max-w-md">화려한 브랜드 명성보다 본질적인 효능에 집중합니다. AI 분석을 통한 당신만의 비스포크 루틴을 만나보세요.</p>
+                <div class="flex space-x-4">
+                    <a href="#ai-diagnostic" class="bg-[#1a1a1a] text-white px-8 py-4 rounded-full font-bold hover:bg-[#333] transition">무료 피부 진단하기</a>
+                    <a href="#shop" class="border border-[#1a1a1a] px-8 py-4 rounded-full font-bold hover:bg-[#1a1a1a] hover:text-white transition">베스트셀러 보기</a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?q=80&w=1000&auto=format&fit=crop" alt="Skin Care Main" class="w-full h-[500px] object-cover">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl max-w-[200px]">
+                    <p class="text-xs text-gray-400 mb-2">실시간 인기 급상승</p>
+                    <p class="font-bold text-sm">#속건조해결 #앰플</p>
+                    <div class="mt-3 flex -space-x-2">
+                        <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=1" alt="user">
+                        <img class="w-8 h-8 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=2" alt="user">
+                        <div class="w-8 h-8 rounded-full border-2 border-white bg-gray-100 flex items-center justify-center text-[10px] font-bold">+12</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Diagnostic Simulation -->
+    <section id="ai-diagnostic" class="py-20 bg-[#f4f1ea]">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold mb-4">AI 뷰티 테크 스테이션</h2>
+                <p class="text-gray-600">스마트폰 카메라로 현재 피부 상태를 진단하고 최적의 성분을 추천받으세요.</p>
+            </div>
+            
+            <div class="bg-white rounded-3xl shadow-lg overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-8 bg-[#1a1a1a] flex flex-center justify-center relative">
+                    <div class="w-full max-w-sm aspect-[3/4] border-2 border-dashed border-[#d4af37]/50 rounded-2xl relative overflow-hidden flex items-center justify-center text-white/50">
+                        <div class="text-center p-8">
+                            <i class="fa-solid fa-camera text-4xl mb-4"></i>
+                            <p>정면 사진을 업로드하거나<br>카메라로 촬영해주세요</p>
+                        </div>
+                        <div class="ai-scanner"></div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-12">
+                    <h3 class="text-2xl font-bold mb-6">분석 대기 중</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-medium">수분도 (Hydration)</span>
+                                <span class="text-sm text-[#d4af37] font-bold">-- %</span>
+                            </div>
+                            <div class="w-full bg-gray-100 h-2 rounded-full"><div class="bg-gray-300 h-2 rounded-full w-0 transition-all duration-1000"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-medium">탄력 (Elasticity)</span>
+                                <span class="text-sm text-[#d4af37] font-bold">-- %</span>
+                            </div>
+                            <div class="w-full bg-gray-100 h-2 rounded-full"><div class="bg-gray-300 h-2 rounded-full w-0 transition-all duration-1000"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-medium">민감도 (Sensitivity)</span>
+                                <span class="text-sm text-[#d4af37] font-bold">-- %</span>
+                            </div>
+                            <div class="w-full bg-gray-100 h-2 rounded-full"><div class="bg-gray-300 h-2 rounded-full w-0 transition-all duration-1000"></div></div>
+                        </div>
+                    </div>
+                    <div class="mt-10 p-6 bg-gray-50 rounded-xl border border-dashed border-gray-200">
+                        <p class="text-sm text-gray-500 text-center italic">사진을 분석하면 당신만을 위한 **'비스포크 앰플'** 레시피가 생성됩니다.</p>
+                    </div>
+                    <button class="w-full mt-8 bg-[#d4af37] text-white py-4 rounded-xl font-bold hover:bg-[#b8962f] transition shadow-lg shadow-[#d4af37]/20">진단 시작하기</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section with Efficacy Filters -->
+    <section id="shop" class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-serif font-bold mb-4">효능 중심 큐레이션</h2>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="px-5 py-2 bg-[#1a1a1a] text-white rounded-full text-sm">전체</button>
+                        <button class="px-5 py-2 bg-white border border-gray-200 rounded-full text-sm hover:border-[#d4af37]">#수분진정</button>
+                        <button class="px-5 py-2 bg-white border border-gray-200 rounded-full text-sm hover:border-[#d4af37]">#광채미백</button>
+                        <button class="px-5 py-2 bg-white border border-gray-200 rounded-full text-sm hover:border-[#d4af37]">#탄력케어</button>
+                        <button class="px-5 py-2 bg-white border border-gray-200 rounded-full text-sm hover:border-[#d4af37]">#슬로우에이징</button>
+                    </div>
+                </div>
+                <div class="mt-6 md:mt-0">
+                    <select class="bg-transparent border-b-2 border-gray-200 py-2 focus:outline-none focus:border-[#d4af37]">
+                        <option>추천순</option>
+                        <option>가격 낮은순</option>
+                        <option>리뷰 많은순</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-10">
+                <!-- Product Card 1 -->
+                <div class="product-card group relative">
+                    <div class="relative overflow-hidden rounded-2xl bg-[#f0f0f0] aspect-square mb-4">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=600&auto=format&fit=crop" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-white/90 px-3 py-1 rounded-full text-[10px] font-bold">BEST</div>
+                        <div class="quick-view absolute inset-x-0 bottom-0 p-4 opacity-0 transform translate-y-4 transition-all duration-300">
+                            <button class="w-full bg-[#1a1a1a] text-white py-3 rounded-lg text-sm font-bold shadow-xl">Quick Add</button>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xs text-[#d4af37] font-bold mb-1 uppercase tracking-wider">나이아신아마이드 15%</p>
+                        <h3 class="font-bold mb-1">글로우 래디언스 세럼</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-lg font-bold">28,000원</span>
+                            <span class="text-sm text-gray-400 line-through">35,000원</span>
+                        </div>
+                        <div class="flex items-center text-xs text-gray-500">
+                            <div class="flex text-yellow-400 mr-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            (1,248)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card group relative">
+                    <div class="relative overflow-hidden rounded-2xl bg-[#f0f0f0] aspect-square mb-4">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=600&auto=format&fit=crop" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="absolute top-4 left-4 bg-[#d4af37] text-white px-3 py-1 rounded-full text-[10px] font-bold">1+1</div>
+                        <div class="quick-view absolute inset-x-0 bottom-0 p-4 opacity-0 transform translate-y-4 transition-all duration-300">
+                            <button class="w-full bg-[#1a1a1a] text-white py-3 rounded-lg text-sm font-bold shadow-xl">Quick Add</button>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xs text-[#d4af37] font-bold mb-1 uppercase tracking-wider">세라마이드 NP</p>
+                        <h3 class="font-bold mb-1">베리어 릴리프 앰플</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-lg font-bold">32,000원</span>
+                        </div>
+                        <div class="flex items-center text-xs text-gray-500">
+                            <div class="flex text-yellow-400 mr-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            (856)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card group relative">
+                    <div class="relative overflow-hidden rounded-2xl bg-[#f0f0f0] aspect-square mb-4">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?q=80&w=600&auto=format&fit=crop" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="quick-view absolute inset-x-0 bottom-0 p-4 opacity-0 transform translate-y-4 transition-all duration-300">
+                            <button class="w-full bg-[#1a1a1a] text-white py-3 rounded-lg text-sm font-bold shadow-xl">Quick Add</button>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xs text-[#d4af37] font-bold mb-1 uppercase tracking-wider">레티놀 0.1%</p>
+                        <h3 class="font-bold mb-1">오버나이트 리뉴얼 토너</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-lg font-bold">24,000원</span>
+                        </div>
+                        <div class="flex items-center text-xs text-gray-500">
+                            <div class="flex text-yellow-400 mr-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+                            </div>
+                            (432)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card group relative">
+                    <div class="relative overflow-hidden rounded-2xl bg-[#f0f0f0] aspect-square mb-4">
+                        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?q=80&w=600&auto=format&fit=crop" alt="Product" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <div class="quick-view absolute inset-x-0 bottom-0 p-4 opacity-0 transform translate-y-4 transition-all duration-300">
+                            <button class="w-full bg-[#1a1a1a] text-white py-3 rounded-lg text-sm font-bold shadow-xl">Quick Add</button>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-xs text-[#d4af37] font-bold mb-1 uppercase tracking-wider">히알루론산 콤플렉스</p>
+                        <h3 class="font-bold mb-1">하이드라 필링 크림</h3>
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="text-lg font-bold">29,000원</span>
+                        </div>
+                        <div class="flex items-center text-xs text-gray-500">
+                            <div class="flex text-yellow-400 mr-1">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            (2,105)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shorts / Discovery Section -->
+    <section class="py-20 bg-white border-y border-gray-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 mb-10 flex justify-between items-center">
+            <h2 class="text-3xl font-serif font-bold">#뷰티_숏츠</h2>
+            <a href="#" class="text-sm font-bold border-b-2 border-[#d4af37]">더 많은 팁 보기</a>
+        </div>
+        <div class="flex space-x-6 overflow-x-auto px-4 pb-10 custom-scrollbar">
+            <!-- Shorts Item -->
+            <div class="flex-none w-64 aspect-[9/16] bg-gray-200 rounded-3xl relative overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc4033c8?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition flex items-center justify-center">
+                    <i class="fa-solid fa-play text-white text-4xl opacity-80"></i>
+                </div>
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p class="text-xs font-bold mb-1">@BeautyLog</p>
+                    <p class="text-sm">앰플 하나로 광채 내는 법 ✨</p>
+                </div>
+            </div>
+            <!-- More items (Repeat for demo) -->
+            <div class="flex-none w-64 aspect-[9/16] bg-gray-200 rounded-3xl relative overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1512496011951-a99934179dd6?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20 transition flex items-center justify-center"><i class="fa-solid fa-play text-white text-4xl opacity-80"></i></div>
+                <div class="absolute bottom-4 left-4 text-white"><p class="text-sm font-bold">모닝 루틴 3단계</p></div>
+            </div>
+            <div class="flex-none w-64 aspect-[9/16] bg-gray-200 rounded-3xl relative overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1590156221170-28a1d24f50ed?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20 transition flex items-center justify-center"><i class="fa-solid fa-play text-white text-4xl opacity-80"></i></div>
+                <div class="absolute bottom-4 left-4 text-white"><p class="text-sm font-bold">화꾸 가이드 🎀</p></div>
+            </div>
+            <div class="flex-none w-64 aspect-[9/16] bg-gray-200 rounded-3xl relative overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1616671285410-097931885542?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20 transition flex items-center justify-center"><i class="fa-solid fa-play text-white text-4xl opacity-80"></i></div>
+                <div class="absolute bottom-4 left-4 text-white"><p class="text-sm font-bold">속건조 팩 만들기</p></div>
+            </div>
+            <div class="flex-none w-64 aspect-[9/16] bg-gray-200 rounded-3xl relative overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-black/20 transition flex items-center justify-center"><i class="fa-solid fa-play text-white text-4xl opacity-80"></i></div>
+                <div class="absolute bottom-4 left-4 text-white"><p class="text-sm font-bold">슬로우에이징 식단</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1a1a] text-white py-16 px-4">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+            <div class="col-span-2">
+                <h3 class="text-3xl font-serif font-bold text-[#d4af37] mb-6">LUX & PURE</h3>
+                <p class="text-gray-400 max-w-sm mb-6">우리는 과학적으로 증명된 성분만을 사용하며, 당신의 피부가 가장 건강할 때의 본연의 빛을 찾아드리는 것을 목표로 합니다.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#d4af37] transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#d4af37] transition"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-[#d4af37] transition"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">CUSTOMER SERVICE</h4>
+                <ul class="space-y-3 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                    <li><a href="#" class="hover:text-white transition">1:1 문의</a></li>
+                    <li><a href="#" class="hover:text-white transition">배송조회</a></li>
+                    <li><a href="#" class="hover:text-white transition">멤버십 혜택</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-6">POLICY</h4>
+                <ul class="space-y-3 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-white transition">이용약관</a></li>
+                    <li><a href="#" class="hover:text-white transition">개인정보처리방침</a></li>
+                    <li><a href="#" class="hover:text-white transition">성분 정보 공개 가이드</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-white/10 mt-16 pt-8 text-center text-gray-500 text-xs">
+            © 2024 LUX & PURE Corp. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Simple JS for simulation -->
+    <script>
+        // Diagnostic Simulation Button
+        const diagnosticBtn = document.querySelector('#ai-diagnostic button');
+        diagnosticBtn.addEventListener('click', () => {
+            diagnosticBtn.innerText = "분석 중...";
+            diagnosticBtn.disabled = true;
+            
+            const bars = document.querySelectorAll('#ai-diagnostic .w-full.bg-gray-100 .bg-gray-300');
+            const values = document.querySelectorAll('#ai-diagnostic .text-[#d4af37].font-bold');
+            const targetValues = [85, 92, 45]; // Simulation target values
+            const states = ['최적', '우수', '주의'];
+
+            bars.forEach((bar, index) => {
+                setTimeout(() => {
+                    bar.style.width = targetValues[index] + '%';
+                    bar.classList.replace('bg-gray-300', 'bg-[#d4af37]');
+                    values[index].innerText = targetValues[index] + '% (' + states[index] + ')';
+                }, index * 500);
+            });
+
+            setTimeout(() => {
+                diagnosticBtn.innerText = "맞춤 처방 완료 - 결과 보기";
+                diagnosticBtn.disabled = false;
+                diagnosticBtn.classList.replace('bg-[#d4af37]', 'bg-green-600');
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
